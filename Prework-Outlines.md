@@ -26,7 +26,7 @@
 
 `* Practice practice practice`
 
-###Pretend You Time is Worth $1000/hr
+### Pretend You Time is Worth $1000/hr
 
 `Summary: Have a busy schedule? Reevaluate your weekly tasks. Whats worth your time if you made 000/hr? Focus on these aspects and remove activities that are truly a waste of time. If you value your time this way you’ll be more productive.`
 

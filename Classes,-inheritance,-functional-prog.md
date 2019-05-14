@@ -11,10 +11,7 @@
 
 `$(#insideDiv).on('click', function() => {`
 
-`console.log(this) //this === #insideDiv`
-
-})`
-`});`
+`console.log(this) //this === #insideDiv })});`
 
 # Functional Programming (FP)
 * Helps create more functional programs with less code

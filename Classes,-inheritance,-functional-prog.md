@@ -1,8 +1,12 @@
 # Contextual This
 * refers to the parent
+
 `$(#div).on('click, function() => {`
+
 `console.log(this) //this === #div`
+
 `});`
+
 *Be careful with the scope of this
 `$(#div).on('click', function() => {`
 `$(#insideDiv).on('click', function() => {

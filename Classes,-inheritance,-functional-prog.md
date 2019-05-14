@@ -9,7 +9,7 @@
 
 `$(#div).on('click', function() => {`
 
-`$(#insideDiv).on('click', function() => {
+`$(#insideDiv).on('click', function() => {`
 
 `console.log(this) //this === #insideDiv`
 

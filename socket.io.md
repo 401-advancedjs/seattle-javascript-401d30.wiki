@@ -13,6 +13,9 @@
 
 `var nsp = io.of('/my-namespace');`<br>
 `nsp.on('connection', function(socket) {`<br>
-   `console.log('someone connected');`<br>
-   `nsp.emit('hi', 'Hello everyone!');`<br>
+   `   console.log('someone connected');`<br>
+   `   nsp.emit('hi', 'Hello everyone!');`<br>
 `});`
+
+* use join method to connect a socket to a channel
+* best way to debug: `DEBUG=* node app.js`

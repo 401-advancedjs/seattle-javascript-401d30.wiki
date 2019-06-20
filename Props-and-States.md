@@ -1,8 +1,8 @@
-`class Welcome extends React.Component {
-  render() {
-    return <h1>Hello, {this.props.name}</h1>;
-  }
-}`
+`class Welcome extends React.Component {`
+  `render() {`
+    `return <h1>Hello, {this.props.name}</h1>;`
+  `}`
+`}`
 
 `setState({ searchTerm: event.target.value })`
 
@@ -17,23 +17,23 @@
 * The React team mentioned that there may be a performance boost for functional component in future React versions
 
 
-`function ActionLink() {
-  function handleClick(e) {
-    e.preventDefault();
-    console.log('The link was clicked.');
-  }
+`function ActionLink() {`
+  `function handleClick(e) {`
+    `e.preventDefault();`
+    `console.log('The link was clicked.');`
+  `}`
+``
+  `return (`
+    `<a href="#" onClick={handleClick}>`
+      `Click me`
+    `</a>`
+  `);`
+`}`
 
-  return (
-    <a href="#" onClick={handleClick}>
-      Click me
-    </a>
-  );
-}`
-
-`<form>
-  <label>
-    Name:
-    <input type="text" name="name" />
-  </label>
-  <input type="submit" value="Submit" />
-</form>`
+`<form>`
+  `<label>`
+    `Name:`
+   ` <input type="text" name="name" />`
+  `</label>`
+  `<input type="submit" value="Submit" />`
+`</form>`

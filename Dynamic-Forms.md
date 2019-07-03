@@ -1,13 +1,13 @@
 * Form Containers
-`import React, {Component} from 'react';  `<br>
+`import React, {Component} from 'react';  ` <br>
 <br>
-`/* Import Components */`
-`import CheckBox from '../components/CheckBox'; ` 
-`import Input from '../components/Input';`
-`import TextArea from '../components/TextArea';`
-`import Select from '../components/Select';`
-`import Button from '../components/Button'`
-``
+`/* Import Components */`<br>
+`import CheckBox from '../components/CheckBox'; ` <br>
+`import Input from '../components/Input';`<br>
+`import TextArea from '../components/TextArea';`<br>
+`import Select from '../components/Select';`<br>
+`import Button from '../components/Button'`<br>
+<br>
 `class FormContainer extends Component {  `
 `  constructor(props) {`
 `    super(props);`
